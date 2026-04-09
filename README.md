@@ -137,29 +137,26 @@ Desplegados en **Polygon Amoy Testnet** (Octubre 2025).
 
 ---
 
-## Desarrollo Local
+## Development Setup
 
 ```bash
-# Clonar
+# Clone the repo
 git clone https://github.com/INDIGOAZUL/la-tanda-web.git
 cd la-tanda-web
 
-# Frontend (archivos estaticos)
-# Abrir cualquier .html en el navegador o servir con:
+# Serve the frontend locally (any .html page)
 npx serve .
+# Then open http://localhost:3000 in your browser
 
-# Smart contracts
-cd smart-contracts
-npm install
-npx hardhat compile
-npx hardhat test
+# Backend (API + database) runs on the production server.
+# Backend development requires SSH access to the server.
 ```
 
-> **Nota:** El backend (API + DB) corre en el servidor de produccion. Para desarrollo backend se requiere acceso SSH al servidor.
+> **Note:** Frontend is static files only — no build step. The backend API is on `latanda.online` and serves the live database.
 
 ---
 
-## Estructura del Proyecto
+## Project Structure
 
 ```
 la-tanda-web/
